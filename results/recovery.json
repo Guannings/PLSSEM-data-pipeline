@@ -1,0 +1,12 @@
+{
+  "surveys_per_sample_size": 500,
+  "bootstrap_resamples": 500,
+  "sample_sizes": [
+    150,
+    300,
+    600
+  ],
+  "seed": 2026,
+  "large_survey_size": 200000,
+  "numpy": "2.3.5"
+}

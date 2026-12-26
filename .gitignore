@@ -1,0 +1,44 @@
+# ── No data is ever committed to this repo ──────────────────────────
+# Real survey data is confidential and stays out of version control.
+# Run data_prep/generate_synthetic_data.py to create local test data.
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.RData
+*.Rhistory
+data/
+synthetic_data/
+r_results/
+output/
+
+# ── Generated figures ───────────────────────────────────────────────
+*.png
+*.pdf
+figures_output/
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+
+# ── R ───────────────────────────────────────────────────────────────
+.Rproj.user/
+*.Rproj
+
+# ── OS / editor ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ── The one exception: results/ ─────────────────────────────────────
+# Summary tables and one figure from a run on the SYNTHETIC data only.
+# tests/test_results.py fails if they were produced from any other input.
+# Nothing in results/ holds survey responses. Keep this block last.
+!results/
+!results/*.csv
+!results/*.json
+!results/*.png

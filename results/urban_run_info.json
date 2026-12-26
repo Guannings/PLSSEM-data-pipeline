@@ -1,0 +1,19 @@
+{
+  "script": "analysis/run_metro_grouping.R",
+  "bootstrap_resamples": 5000,
+  "seed": 42,
+  "r": "R version 4.5.2 (2025-10-31)",
+  "seminr": "2.5.0",
+  "inputs": {
+    "survey_a": {
+      "file": "survey_a_clean.csv",
+      "md5": "79e8f9ccaf70bf84492cccd999122bd7",
+      "rows": 600
+    },
+    "survey_b": {
+      "file": "survey_b_clean.csv",
+      "md5": "9c21a3a2ea6f14b2de4e7c5b8022ce0d",
+      "rows": 600
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Python dependencies for the data-prep, cross-check and figure scripts.
+# Install with:  pip install -r requirements.txt
+# (the tests also need pytest)
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
